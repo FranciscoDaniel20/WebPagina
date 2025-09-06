@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzería Bella Pizza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Styles.CSS">
+</head>
+<body>
+    <header>
+        <div style="display: flex; align-items: center; justify-content: center; gap: 2rem; flex-wrap: wrap;">
+            <div class="header-logo" style="position:static; box-shadow:none;">
+                <img src="https://th.bing.com/th/id/R.9cb6bf18d7dc42a37951023b7c95da3a?rik=rcgJpL%2fdJvCuoA&riu=http%3a%2f%2f2.bp.blogspot.com%2f-8ogHKdMzQvo%2fUn3Pcg0HC0I%2fAAAAAAAAAHk%2f5Pao8FbNg3Y%2fw1200-h630-p-k-no-nu%2fLogo%2bUMG.jpg&ehk=MuSwvVeDjDmeXz2bkdAsPz1NomHBpkX7jGR4LEF03gM%3d&risl=&pid=ImgRaw&r=0" alt="Logo UMG" style="width:90px;height:90px;object-fit:contain;border-radius:50%;background:#fff;padding:8px;border:3px solid #d7263d;box-shadow:0 2px 10px rgba(0,0,0,0.15);">
+            </div>
+            <div>
+                <h1 style="margin-bottom:0.5rem;">Pizzería Bella Pizza</h1>
+                <p style="margin-top:0;">¡Las mejores pizzas artesanales de la ciudad!</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <a href="#menu">Menú</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="container">
+        <section id="menu">
+            <h2>Menú de Pizzas</h2>
+            <div class="menu">
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Pizza Margarita">
+                    <h3>Margarita</h3>
+                    <p>Salsa de tomate, mozzarella fresca, albahaca y aceite de oliva.</p>
+                    <div class="precio">$8.00</div>
+                </div>
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1548365328-8b8490b3d4c6?auto=format&fit=crop&w=400&q=80" alt="Pizza Pepperoni">
+                    <h3>Pepperoni</h3>
+                    <p>Queso mozzarella, salsa de tomate y abundante pepperoni.</p>
+                    <div class="precio">$9.50</div>
+                </div>
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Pizza Cuatro Quesos">
+                    <h3>Cuatro Quesos</h3>
+                    <p>Mozzarella, gorgonzola, parmesano y queso de cabra.</p>
+                    <div class="precio">$10.00</div>
+                </div>
+                <div class="pizza">
+                    <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=400&q=80" alt="Pizza Vegetariana">
+                    <h3>Vegetariana</h3>
+                    <p>Tomate, mozzarella, champiñones, pimientos, cebolla y aceitunas.</p>
+                    <div class="precio">$9.00</div>
+                </div>
+            </div>
+        </section>
+        <section id="contacto" style="margin-top:2.5rem;">
+            <h2>Contacto</h2>
+            <p>Dirección: Calle de la Pizza 123, Ciudad Gourmet</p>
+            <p>Teléfono: (555) 123-4567</p>
+            <p>Email: info@bellapizza.com</p>
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" required></textarea><br><br>
+                <button type="submit" style="background:#d7263d;color:#fff;padding:0.5rem 1.5rem;border:none;border-radius:5px;font-size:1rem;cursor:pointer;">Enviar</button>
+            </form>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025 Pizzería Bella Pizza. Todos los derechos reservados.
+    </footer>
+    <script src="Script.JS"></script>
+</body>
+</html>
